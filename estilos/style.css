@@ -125,6 +125,37 @@ article.intro-container mark {
     font-weight: bold;
 }
 
-table {
+
+
+th, td {
+    text-align: center;
     border-collapse: collapse;
+    padding: 8px;
+}
+
+th.hnome {
+    text-align: left;
+    text-indent: 10px;
+}
+
+td.nome {
+    text-align: left;
+    text-indent: 5px;
+    width: 40%;
+}
+
+tbody tr:nth-child(2n) {
+    background-color: var(--fundo-claro);
+}
+
+table {
+    background-color: var(--fundo-escuro);
+    margin: 20px;
+    color: var(--texto);
+    border-radius: 20px;
+}
+
+thead {
+    background-color: var(--fundo-claro);
+    border-radius: 20px;
 }
